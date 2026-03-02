@@ -38,4 +38,10 @@
         tools:layout_editor_absoluteX="149dp"
         tools:layout_editor_absoluteY="213dp" />
 
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:layout_editor_absoluteX="180dp"
+        tools:layout_editor_absoluteY="77dp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
