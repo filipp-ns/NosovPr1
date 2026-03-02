@@ -24,4 +24,18 @@
         tools:layout_editor_absoluteX="177dp"
         tools:layout_editor_absoluteY="181dp" />
 
+    <com.google.android.gms.maps.MapView
+        android:id="@+id/mapView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:layout_editor_absoluteX="159dp"
+        tools:layout_editor_absoluteY="471dp" />
+
+    <com.google.android.material.chip.Chip
+        android:id="@+id/chip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:layout_editor_absoluteX="149dp"
+        tools:layout_editor_absoluteY="213dp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
