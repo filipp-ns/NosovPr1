@@ -39,4 +39,12 @@
         tools:layout_editor_absoluteX="135dp"
         tools:layout_editor_absoluteY="93dp" />
 
+    <ToggleButton
+        android:id="@+id/toggleButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ToggleButton"
+        tools:layout_editor_absoluteX="135dp"
+        tools:layout_editor_absoluteY="432dp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
